@@ -1,0 +1,86 @@
+configuration {
+    modi: "drun,run";
+    show-icons: true;
+    terminal: "alacritty";
+    drun-display-format: "{icon} {name}";
+    location: 0;
+    hide-scrollbar: true;
+    display-drun: "   ";
+}
+
+* {
+    /* Cores Gruvbox Dark Hard */
+    bg: #1d2021;      /* Seu $black oficial [cite: 63] */
+    bg-alt: #282828;  /* Seu $darkblue oficial [cite: 63] */
+    fg: #928374;      /* Seu $mediumgrey oficial [cite: 69] */
+    accent: #8ec07c;  /* Verde do Spotify/CPU */
+
+    background-color: @bg;
+    text-color: @fg;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    spacing: 0;
+}
+
+window {
+    width: 25%;       /* Janela mais estreita */
+    border: 3px;
+    border-color: @accent;
+    background-color: @bg;
+}
+
+listview {
+    lines: 6;         /* Apenas 6 programas (janela mais baixa) */
+    background-color: @bg;
+    scrollbar: false;
+    border: 0px;      /* Mata a linha azul */
+}
+
+/* BLOCOS PARA MATAR O BRANCO E MANTER O ESCURO */
+element {
+    padding: 6 10;    /* Linhas mais finas */
+    background-color: @bg;
+}
+
+element normal.normal, 
+element alternate.normal {
+    background-color: @bg;
+    text-color: @fg;
+}
+
+element selected {
+    background-color: @bg-alt;
+    text-color: @accent;
+}
+
+/* ÍCONES COLORIDOS */
+element-icon {
+    size: 24;         /* Ícones menores e proporcionais */
+    padding: 0 10 0 0;
+    background-color: transparent;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    vertical-align: 0.5;
+}
+
+/* BARRA DE BUSCA */
+entry {
+    padding: 10;
+    background-color: @bg-alt;
+    text-color: @fg;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    children: [prompt, entry];
+}
+
+prompt {
+    padding: 10 0 0 10;
+    background-color: @bg-alt;
+    text-color: @accent;
+}

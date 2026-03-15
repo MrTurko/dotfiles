@@ -1,0 +1,54 @@
+configuration {
+    font:            "Noto Sans Regular 10";
+    show-icons:      false;
+    disable-history: false;
+}
+
+window {
+    background-color: #1d2021; /* Seu $black oficial */
+    border:           3px;
+    border-color:     #8ec07c; /* Verde da sua CPU/Spotify */
+    padding:          10;      
+    width:            150px; 
+    location:         east;    
+    anchor:           east;
+}
+
+listview {
+    /* Definido em 7 para encaixar o Hibernar sem sobrar espaço */
+    lines:     7;              
+    columns:   1;
+    scrollbar: false;
+    spacing:   4px;
+    background-color: #1d2021;
+}
+
+element {
+    border:  0;
+    padding: 8px;              
+    background-color: #1d2021;
+}
+
+element-text {
+    background-color: inherit;
+    text-color:       #928374; /* Seu $mediumgrey oficial */
+    vertical-align:   0.5;
+}
+
+/* --- ESTADOS DOS BOTÕES (Proteção contra o branco) --- */
+
+element.normal.normal,
+element.alternate.normal {
+    background-color: #1d2021;
+    text-color:       #928374;
+}
+
+element.selected.normal {
+    background-color: #282828; /* Seu $darkblue oficial */
+    text-color:       #8ec07c; /* Texto verde ao selecionar */
+}
+
+mainbox {
+    background-color: #1d2021;
+    children: [listview];
+}
