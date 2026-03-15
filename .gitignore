@@ -1,0 +1,27 @@
+# --- Segurança e Privacidade ---
+# Bloqueia históricos de comandos (que podem conter senhas digitadas)
+*history*
+*.log
+
+# --- Neovim / Vim ---
+# Arquivos temporários de edição (swap)
+*.swp
+*.swo
+# Histórico do navegador de arquivos netrw
+.netrwhist
+# Pastas de desfazer/backup (se o senhor as utiliza)
+undodir/
+backup/
+# Pasta de plugins (não deve ser salva, o lazy-lock.json já cuida disso)
+.config/nvim/lua/plugins/
+
+# --- Sistema e Cache ---
+.cache/
+.dbus/
+node_modules/
+__pycache__/
+
+# --- Chaves e Segredos ---
+*.key
+*.pem
+.env
